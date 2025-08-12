@@ -16,5 +16,5 @@ Welcome to my hands-on cybersecurity projects portfolio! These projects showcase
 - CompTIA Security+ (Planned)
 
 ## 📫 Contact
-- **LinkedIn:** [Your LinkedIn Link]
-- **Email:** youremail@example.com
+- **LinkedIn:** [https://www.linkedin.com/in/courtneyking22/]
+- **Email:** cbwarren28@gmail.com
